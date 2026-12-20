@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extinction Run - Meren Games</title>
+<meta name="description" content="Extinction Run by Meren Games: Meren Games.">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="canonical" href="https://yakhshibekyan612.github.io/extinction-run/">
+<meta name="theme-color" content="#140d09"><style>
+:root{--ink:#2b1d12;--muted:#6f5a47;--paper:#fbf4e6;--paper2:#f3e6cf;--edge:#d9bf94;--lava:#e0661a;--lava2:#ff9a3d;--deep:#140d09;--link:#a7400a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);
+ background:var(--deep) url(img/hero.jpg) center top/cover fixed}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(20,13,9,.35),rgba(20,13,9,.88) 420px,rgba(20,13,9,.96));z-index:-1}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{color:var(--lava)}
+.hero{text-align:center;padding:34px 18px 8px}
+.hero img.logo{width:min(380px,78vw);height:auto;filter:drop-shadow(0 10px 22px rgba(0,0,0,.6))}
+.hero .by{color:#f3dcb8;letter-spacing:.18em;text-transform:uppercase;font-size:13px;margin:2px 0 0;text-shadow:0 2px 6px #000}
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px auto 0;max-width:900px;padding:0 12px}
+nav.tabs a{color:#fbe7c8;text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,170,90,.45);
+ background:rgba(30,18,10,.6);backdrop-filter:blur(6px);font-weight:600;font-size:15px}
+nav.tabs a:hover{border-color:var(--lava2);color:#fff}
+nav.tabs a.on{background:linear-gradient(180deg,var(--lava2),var(--lava));color:#2a1204;border-color:#ffc58a;box-shadow:0 4px 14px rgba(224,102,26,.45)}
+main{max-width:860px;margin:22px auto 0;padding:0 14px 30px}
+.card{background:linear-gradient(180deg,var(--paper),var(--paper2));border:1px solid var(--edge);border-radius:20px;
+ padding:34px clamp(18px,5vw,46px);box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 0 4px rgba(255,255,255,.35)}
+h1{font-size:clamp(27px,5vw,36px);line-height:1.15;margin:0 0 6px;color:#3a1d08}
+.date{color:var(--muted);font-size:14px;margin:0 0 22px}
+h2{font-size:22px;margin:40px 0 10px;padding-top:14px;border-top:2px dashed rgba(167,64,10,.25);color:#4a2208}
+h2:first-of-type{border-top:0}
+h3{font-size:18px;margin:24px 0 6px;color:#5a2c0c}
+.box{background:#fff8ec;border:1px solid #f0c48e;border-left:6px solid var(--lava);border-radius:12px;padding:14px 18px;margin:18px 0}
+.toc{background:rgba(255,255,255,.55);border:1px solid var(--edge);border-radius:14px;padding:12px 18px;margin:18px 0 6px}
+.toc b{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:6px 0 0;padding-left:22px;columns:2 260px;column-gap:28px}
+.toc li{margin:2px 0;break-inside:avoid}
+.wide{overflow-x:auto;margin:10px 0;border-radius:12px;border:1px solid var(--edge)}
+table{border-collapse:collapse;width:100%;font-size:15px;background:#fffaf1;min-width:620px}
+th{background:#4a2410;color:#ffe3bf;text-align:left;padding:10px;font-size:14px}
+td{padding:10px;vertical-align:top;border-top:1px solid #ecd8b6}
+tr:nth-child(even) td{background:#fbf0dd}
+ul,ol{padding-left:24px}
+li{margin:4px 0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:10px 14px 10px 52px;margin:8px 0;background:#fff8ec;border:1px solid #f0d2a8;border-radius:12px}
+.steps li:before{content:counter(s);position:absolute;left:12px;top:9px;width:28px;height:28px;border-radius:50%;
+ background:linear-gradient(180deg,var(--lava2),var(--lava));color:#2a1204;font-weight:800;text-align:center;line-height:28px}
+.btn{display:inline-block;background:linear-gradient(180deg,var(--lava2),var(--lava));color:#2a1204!important;font-weight:700;text-decoration:none;
+ padding:11px 20px;border-radius:12px;box-shadow:0 5px 14px rgba(224,102,26,.4);margin:6px 8px 6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.tile{display:block;text-decoration:none;color:var(--ink);background:#fff8ec;border:1px solid #f0d2a8;border-radius:16px;padding:18px}
+.tile:hover{border-color:var(--lava);transform:translateY(-2px);transition:.15s}
+.tile b{display:block;font-size:18px;color:#4a2208;margin-bottom:4px}
+.tile span{color:var(--muted);font-size:15px}
+.todo{background:#ffe066;color:#000;padding:0 4px;border-radius:4px}
+footer{text-align:center;color:#cdb79a;font-size:14px;padding:6px 14px 40px}
+footer a{color:#ffb878}
+.top{display:inline-block;margin-top:26px;font-size:14px}
+@media(max-width:640px){body{font-size:16px}.card{border-radius:16px}
+ .wide{border:0;overflow:visible}table{min-width:0;background:none}table,tbody,tr,td{display:block;width:100%}
+ tr:first-child{display:none}tr{background:#fff8ec;border:1px solid #f0d2a8;border-radius:14px;margin:0 0 12px;padding:6px 14px}
+ tr:nth-child(even) td,td{background:none;border:0;padding:6px 0}
+ td:before{content:attr(data-label);display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lava);font-weight:700}
+ tr td+td{border-top:1px dashed #ecd2aa!important}}
+@media print{body{background:#fff}body:before,.hero,nav.tabs,footer{display:none}.card{box-shadow:none;border:0}}
+</style></head><body id="top">
+<header class="hero"><a href="index.html"><img class="logo" src="img/logo.webp" alt="Extinction Run" width="380" height="212"></a>
+<p class="by">by Meren Games</p></header>
+<nav class="tabs"><a href="index.html" class="on">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete account</a></nav>
+<main><article class="card">
+<h1>Extinction Run</h1>
+<p class="date">An endless dinosaur runner for Android by Meren Games.</p>
+<p>Run, jump and dodge through a world that is ending: lava, falling rocks and the Danger Zone. Collect bones and eggs, unlock dinosaurs with their own abilities, and fill your fossil album card by card.</p>
+<div class="grid">
+<a class="tile" href="privacy.html"><b>Privacy Policy</b><span>What data the game uses, why, and your choices.</span></a>
+<a class="tile" href="terms.html"><b>Terms of Use</b><span>The rules for playing and buying in the game.</span></a>
+<a class="tile" href="delete-account.html"><b>Delete account</b><span>Remove your account and all progress.</span></a>
+</div>
+<h2>Support</h2>
+<p>Questions, a problem with a purchase, or lost progress? Write to us and add your player ID (at the bottom of <b>Settings</b> in the game).</p>
+<p><a class="btn" href="mailto:gamesofdavit@gmail.com?subject=Extinction%20Run%20support">Contact support</a></p>
+<a class="top" href="#top">&uarr; Back to top</a></article></main>
+<footer>&copy; 2026 Meren Games &middot; Davit Yakhshibekyan &middot; <a href="mailto:gamesofdavit@gmail.com">gamesofdavit@gmail.com</a></footer>
+</body></html>
